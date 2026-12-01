@@ -1,7 +1,8 @@
 # PO7774 — Software Developer
 
-\<p align="center">   \<img src="
-Paisajes Idílicos.gif" width="100%" /> \</p>
+<p align="center">
+  <img src="./Paisajes%20Idílicos.gif" width="100%" />
+</p>
 
 \<p align="center">   \<b>Systems Programming · AI · Cybersecurity\</b> \</p>
 
