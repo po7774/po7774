@@ -4,9 +4,8 @@
   <img src="./Paisajes%20Idílicos.gif" width="100%" />
 </p>
 
-\<p align="center">   \<b>Systems Programming · AI · Cybersecurity\</b> \</p>
-
-\<p align="center">   \<i>Exploring technology. Building things from scratch.\</i> \</p>
+## Systems Programming · AI · Cybersecurity
+*Exploring technology and building things from scratch.*
 
 ---
 
@@ -43,6 +42,6 @@ Git · Linux · PostgreSQL · Qt · VS Code · PyCharm · Docker
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; \<i>Building. Breaking. Understanding. Improving.\</i>
-\</p>
+<p>
