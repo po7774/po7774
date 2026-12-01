@@ -1,6 +1,7 @@
 # PO7774 — Software Developer
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=venom&height=180&color=0:101820,100:164e63&text=ILYA&fontColor=ffffff&fontSize=65&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=180\&color=0:101820,100:164e63\&text=ILYA\&fontColor=ffffff\&fontSize=65\&animation=fadeIn)" width="100%" /> \</p>
+\<p align="center">   \<img src="
+Paisajes Idílicos.gif" width="100%" /> \</p>
 
 \<p align="center">   \<b>Systems Programming · AI · Cybersecurity\</b> \</p>
 
