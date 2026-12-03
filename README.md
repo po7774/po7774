@@ -1,8 +1,6 @@
 # PO7774 — Software Developer
 
-\<p align="center">
-&#x20; \<img src="./Paisajes%20Idílicos.gif" width="100%" />
-\</p>
+\<p align="center">   \<img src="./Paisajes%20Idílicos.gif" width="100%" /> \</p>
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Rust-orange?logo=rust&logoColor=white](https://img.shields.io/badge/Rust-orange?logo=rust\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?logo=linux\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/AI-8A2BE2](https://img.shields.io/badge/AI-8A2BE2)" />   \<img src="[https://img.shields.io/badge/Cybersecurity-222222?logo=kalilinux&logoColor=white](https://img.shields.io/badge/Cybersecurity-222222?logo=kalilinux\&logoColor=white)" /> \</p>
 
