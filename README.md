@@ -1,4 +1,4 @@
-PO7774 — Software Developer
+ Welcome back — PO7774 
 
 <p align="center">
   <img src="./Paisajes%20Idílicos.gif" width="100%" />
@@ -16,17 +16,13 @@ PO7774 — Software Developer
 $ whoami
 
 I'm a developer interested in understanding how software works under the hood.
-
 I enjoy exploring system architecture, learning new technologies and building software from scratch.
 
 Interests:
 
 Systems Programming
-
 Artificial Intelligence
-
 Cybersecurity
-
 Compilers & Programming Languages
 
 Linux & Operating Systems
@@ -44,11 +40,8 @@ Git · Linux · PostgreSQL · Qt · VS Code · PyCharm · Docker
 $ currently_learning
 
 Low-level programming
-
 Algorithms & Data Structures
-
 Operating Systems
-
 Network Architecture
 
 <p align="center">
