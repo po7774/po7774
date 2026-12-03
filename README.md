@@ -13,10 +13,6 @@ PO7774 — Software Developer
   <img src="https://img.shields.io/badge/Cybersecurity-222222?logo=kalilinux&logoColor=white" />
 </p>
 
-Systems Programming · AI · Cybersecurity
-
-Exploring technology and building things from scratch.
-
 $ whoami
 
 I'm a developer interested in understanding how software works under the hood.
